@@ -92,7 +92,6 @@ invsym_r <- function(M, tol = 1e-14) {
 #' @note polars is suggested for better performance
 #' @import data.table
 #' @importFrom dplyr lag
-#' @importFrom matlib Ginv
 #' @importFrom utils write.csv
 #' @importFrom stats pchisq qnorm sd weighted.mean as.formula df.residual lm nobs qt relevel
 #' @importFrom stats na.omit predict setNames

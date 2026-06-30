@@ -7,5 +7,8 @@ utils::globalVariables(c(
   "outcome_XX", "diff_from_sq_XX", "ever_strict_increase_XX",
   "ever_strict_decrease_XX", "cluster_group_XX", "_N_for_ctrl",
   "_avg_diff_temp_masked", "diff_y_wXX", "..mycontrols_XX", "time_FE_XX",
-  "row_id", "switcher_tag_XX", "y_hat"
+  "row_id", "switcher_tag_XX", "y_hat",
+  "old_group_XX", "changed_XX", "spell_XX", "periods_since_change_XX",
+  "reset_dummy_XX", "reset_count_XX", "new_group_XX", "count_d_non_miss_XX",
+  "group_XX", "time_XX", "ever_sw_XX", "ngt_bin_XX"
 ))

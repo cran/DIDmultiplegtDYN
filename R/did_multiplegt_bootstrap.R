@@ -49,6 +49,7 @@
 #' @param bootstrap_seed bootstrap_seed
 #' @param base base
 #' @returns A list of the final results updated with the bootstrap standard errors
+#' @importFrom utils getFromNamespace
 #' @noRd
 did_multiplegt_bootstrap <- function(
   df,

@@ -121,3 +121,11 @@ bootstrap_compute_ci_cpp <- function(estimates, sd_vec, ci_level) {
     .Call(`_DIDmultiplegtDYN_bootstrap_compute_ci_cpp`, estimates, sd_vec, ci_level)
 }
 
+compute_Tg_cpp <- function(G, Tvec, Y, F_vec, TGC, EV, CLS, NGT) {
+    .Call(`_DIDmultiplegtDYN_compute_Tg_cpp`, G, Tvec, Y, F_vec, TGC, EV, CLS, NGT)
+}
+
+avg_cumul_cpp <- function(G, Tvec, D, Y, D1, F_vec, Tg_ph, EV, CLS, Mg_ph, NGT, SG, W, ell, ssw_flag, sw_dir) {
+    .Call(`_DIDmultiplegtDYN_avg_cumul_cpp`, G, Tvec, D, Y, D1, F_vec, Tg_ph, EV, CLS, Mg_ph, NGT, SG, W, ell, ssw_flag, sw_dir)
+}
+
