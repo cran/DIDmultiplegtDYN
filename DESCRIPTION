@@ -2,15 +2,16 @@ Package: DIDmultiplegtDYN
 Title: Estimation in Staggered First Switch Designs, where Groups
         Experience their First Treatment Change at Different Points in
         Time
-Version: 2.4.0
+Version: 2.4.1
 Authors@R: 
-    c(person("Anzony", "Quispe", role = c("aut", "cre"), email = "anzony.quispe@gmail.com"),
+    c(person("Ana María", "Patrón", role = c("aut", "cre"), email = "anamaria.patronpinerez@sciencespo.fr"),
+      person("Alberto", "Trelles", role = "aut", email = "albertotrellesd@gmail.com"),
+      person("Clément", "de Chaisemartin", role = "aut", email = "clement.dechaisemartin@sciencespo.fr"),
+      person("Anzony", "Quispe", role = "aut", email = "anzony.quispe@gmail.com"),
       person("Diego", "Ciccia", role = "aut", email = "diego.ciccia@kellogg.northwestern.edu"),
       person("Felix", "Knau", role = "aut", email = "felix.knau@sciencespo.fr"),
       person("Mélitine", "Malezieux", role = "aut", email = "melitine.malezieux@sciencespo.fr"),
-      person("Doulo", "Sow", role = "aut", email = "doulo.sow@ensae.fr"),
-      person("Clément", "de Chaisemartin", role = "aut", email = "clement.dechaisemartin@sciencespo.fr"))
-Maintainer: Anzony Quispe <anzony.quispe@gmail.com>
+      person("Doulo", "Sow", role = "aut", email = "doulo.sow@ensae.fr"))
 Description: Estimation of heterogeneity-robust difference-in-differences estimators, with a binary, discrete, or continuous treatment, in designs where past treatments may affect the current outcome.
 License: MIT + file LICENSE
 LazyData: true
@@ -21,15 +22,17 @@ Imports: data.table, MASS, fixest, dplyr, ggplot2, openxlsx, stats,
 Suggests: polars, callr, rlang
 LinkingTo: Rcpp
 Additional_repositories: https://rpolars.r-universe.dev
-Config/roxygen2/version: 8.0.0
-RoxygenNote: 8.0.0
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: yes
-Packaged: 2026-06-30 09:27:15 UTC; anzony.quisperojas
-Author: Anzony Quispe [aut, cre],
+Packaged: 2026-11-30 22:16:42 UTC; HP
+Author: Ana María Patrón [aut, cre],
+  Alberto Trelles [aut],
+  Clément de Chaisemartin [aut],
+  Anzony Quispe [aut],
   Diego Ciccia [aut],
   Felix Knau [aut],
   Mélitine Malezieux [aut],
-  Doulo Sow [aut],
-  Clément de Chaisemartin [aut]
+  Doulo Sow [aut]
+Maintainer: Ana María Patrón <anamaria.patronpinerez@sciencespo.fr>
 Repository: CRAN
-Date/Publication: 2026-06-30 10:50:19 UTC
+Date/Publication: 2026-12-01 06:00:25 UTC
